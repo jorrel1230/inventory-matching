@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Electronic Display at Center Field",
+    "description": "Massive electronic display positioned at midfield, facing broadcast cameras during games.",
+    "type": "digitalSignage",
+    "quantity": 100
+  },
+  {
+    "name": "Luxury Box Entry",
+    "description": "Access to premium hospitality suites for corporate partner events.",
+    "type": "premiumHospitality",
+    "quantity": 1
+  },
+  {
+    "name": "Stadium Contest with Vehicle Prize",
+    "description": "In-venue contest activation where a fan wins an automobile.",
+    "type": "inGameActivation",
+    "quantity": 1
+  },
+  {
+    "name": "Online Platform Branding",
+    "description": "Company logo and messaging featured on team's official website.",
+    "type": "websiteInclusion",
+    "quantity": 1000
+  },
+  {
+    "name": "Social Platform Content",
+    "description": "Branded posts and content across team's social media channels.",
+    "type": "socialPosts",
+    "quantity": 10
+  },
+  {
+    "name": "Athlete Personal Appearance",
+    "description": "Current roster player to make appearance at sponsor promotional function.",
+    "type": "playerAppearances",
+    "quantity": 2
+  },
+  {
+    "name": "Audio Broadcast Advertisement",
+    "description": "Commercial advertisement slot during team radio programming.",
+    "type": "radioSpot",
+    "quantity": 25
+  },
+  {
+    "name": "Uniform Logo Placement",
+    "description": "Corporate logo patch affixed to team jerseys for season duration.",
+    "type": "jerseyPatch",
+    "quantity": 1
+  },
+  {
+    "name": "Pre-Game Parking Lot Area",
+    "description": "Assigned parking lot space for sponsor pre-game activities.",
+    "type": "tailgateSpace",
+    "quantity": 5
+  },
+  {
+    "name": "Email Newsletter Branding",
+    "description": "Company logo and promotional content in team email communications.",
+    "type": "newsletterInclusion",
+    "quantity": 1500
+  }
+]

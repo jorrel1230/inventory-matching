@@ -1,0 +1,26 @@
+[
+  {
+    "name": "LED Stadium Signage",
+    "description": "MASSIVE LED SIGN! To Appear on 50-yard line, facing the cameras.",
+    "type": "digitalSignage",
+    "quantity": 100
+  },
+  {
+    "name": "VIP Suite Access",
+    "description": "Premium suite access for partner events",
+    "type": "premiumHospitality",
+    "quantity": 1
+  },
+  {
+    "name": "Golden Ticket Activation",
+    "description": "Golden ticket activation, someone at the game will win a free car!",
+    "type": "inGameActivation",
+    "quantity": 1
+  },
+  {
+    "name": "Website Inclusion",
+    "description": "Brand inclusion on team website",
+    "type": "websiteInclusion",
+    "quantity": 1000
+  }
+]

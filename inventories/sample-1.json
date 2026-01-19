@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Test Signage",
+    "cost": 300,
+    "notes": "MASSIVE LED SIGN! To Appear on 50-yard line, facing the cameras.",
+    "quantity": 100,
+    "category": "signage"
+  },
+  {
+    "name": "Golden Ticket",
+    "cost": 10000,
+    "notes": "Golden ticket activation, someone at the game will win a free car!",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "VIP Tickets",
+    "cost": 50,
+    "notes": "",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "tester",
+    "cost": 1,
+    "notes": "",
+    "quantity": 1000,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "7th inning stretch activation",
+    "cost": 0,
+    "notes": "",
+    "quantity": 100,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Ball Cap Game",
+    "cost": 5000,
+    "notes": "",
+    "quantity": 50,
+    "category": "venueEvents"
+  },
+  {
+    "name": "1-Time Suite For Parnter",
+    "cost": 100000,
+    "notes": "",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "More expensive Wine for Parnter",
+    "cost": 10000,
+    "notes": "Partner request",
+    "quantity": 100,
+    "category": "other"
+  }
+]

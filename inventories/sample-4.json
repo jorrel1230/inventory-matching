@@ -1,0 +1,303 @@
+[
+  {
+    "name": "Stadium LED Display",
+    "cost": 500,
+    "notes": "Large electronic display board positioned at midfield, visible to broadcast cameras during live games.",
+    "quantity": 25,
+    "category": "signage"
+  },
+  {
+    "name": "Digital Scoreboard Integration",
+    "cost": 1200,
+    "notes": "Brand logo and messaging integrated into main stadium scoreboard system.",
+    "quantity": 10,
+    "category": "signage"
+  },
+  {
+    "name": "Static Banner Display",
+    "cost": 300,
+    "notes": "Traditional printed banner displayed along stadium perimeter fencing.",
+    "quantity": 50,
+    "category": "signage"
+  },
+  {
+    "name": "Outfield Wall Signage",
+    "cost": 800,
+    "notes": "Permanent signage placement on outfield wall visible to fans and cameras.",
+    "quantity": 15,
+    "category": "signage"
+  },
+  {
+    "name": "Concourse Digital Screens",
+    "cost": 600,
+    "notes": "Digital screen displays in stadium concourse areas for brand messaging.",
+    "quantity": 30,
+    "category": "signage"
+  },
+  {
+    "name": "VIP Suite Access Passes",
+    "cost": 15000,
+    "notes": "Premium hospitality suite access for corporate partners and their guests during games.",
+    "quantity": 5,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Executive Lounge Membership",
+    "cost": 25000,
+    "notes": "Season-long access to exclusive executive lounge with premium amenities.",
+    "quantity": 2,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Premium Seating Package",
+    "cost": 8000,
+    "notes": "Premium seating tickets for partner events and corporate hospitality.",
+    "quantity": 20,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Contest Prize Activation",
+    "cost": 5000,
+    "notes": "In-stadium contest where one lucky fan wins a grand prize vehicle.",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Fan Giveaway Event",
+    "cost": 3000,
+    "notes": "Promotional event where branded merchandise is distributed to fans.",
+    "quantity": 15,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Mid-Game Fan Engagement",
+    "cost": 2000,
+    "notes": "Interactive activation during seventh inning break to engage spectators.",
+    "quantity": 30,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Headwear Distribution",
+    "cost": 8000,
+    "notes": "Promotional event where branded caps are given to fans in attendance.",
+    "quantity": 75,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Corporate Suite Rental",
+    "cost": 120000,
+    "notes": "One-time use of premium suite facility for partner company event.",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Tailgate Space Rental",
+    "cost": 5000,
+    "notes": "Designated tailgate area for partner pre-game events and activations.",
+    "quantity": 10,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Season Ticket Package",
+    "cost": 12000,
+    "notes": "Full season ticket package for partner use.",
+    "quantity": 4,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Parking Pass Bundle",
+    "cost": 2000,
+    "notes": "Premium parking passes for partner events throughout the season.",
+    "quantity": 25,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Team Website Homepage Placement",
+    "cost": 2000,
+    "notes": "Logo and branding featured prominently on official team website homepage.",
+    "quantity": 500,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "Website Banner Advertisement",
+    "cost": 1500,
+    "notes": "Rotating banner advertisement on team website with click-through capability.",
+    "quantity": 1000,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "Newsletter Brand Inclusion",
+    "cost": 800,
+    "notes": "Brand logo and messaging included in team newsletter sent to subscribers.",
+    "quantity": 2000,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "Mobile App Integration",
+    "cost": 3000,
+    "notes": "Brand presence and advertising within official team mobile application.",
+    "quantity": 200,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "Email Campaign Sponsorship",
+    "cost": 1200,
+    "notes": "Brand featured in team email marketing campaigns to subscriber base.",
+    "quantity": 500,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "Social Media Post Package",
+    "cost": 3000,
+    "notes": "Series of branded social media posts across team's official accounts.",
+    "quantity": 12,
+    "category": "socialMedia"
+  },
+  {
+    "name": "Instagram Story Takeover",
+    "cost": 2500,
+    "notes": "Brand featured in team's Instagram stories for 24-hour period.",
+    "quantity": 5,
+    "category": "socialMedia"
+  },
+  {
+    "name": "Twitter Campaign",
+    "cost": 2000,
+    "notes": "Branded content and mentions across team's Twitter/X account.",
+    "quantity": 8,
+    "category": "socialMedia"
+  },
+  {
+    "name": "Facebook Live Sponsorship",
+    "cost": 3500,
+    "notes": "Sponsorship of team's Facebook Live broadcasts and events.",
+    "quantity": 6,
+    "category": "socialMedia"
+  },
+  {
+    "name": "TikTok Content Partnership",
+    "cost": 4000,
+    "notes": "Brand integration in team's TikTok content and short-form videos.",
+    "quantity": 10,
+    "category": "socialMedia"
+  },
+  {
+    "name": "Player Appearance",
+    "cost": 15000,
+    "notes": "Current team player appearance at partner event or activation.",
+    "quantity": 3,
+    "category": "propertyRightsExposure"
+  },
+  {
+    "name": "Alumni Player Appearance",
+    "cost": 10000,
+    "notes": "Former team player appearance for partner promotional events.",
+    "quantity": 5,
+    "category": "propertyRightsExposure"
+  },
+  {
+    "name": "Jersey Patch Placement",
+    "cost": 500000,
+    "notes": "Brand logo patch placement on team jerseys for entire season.",
+    "quantity": 1,
+    "category": "propertyRightsExposure"
+  },
+  {
+ "name": "Helmet Sticker",
+    "cost": 300000,
+    "notes": "Brand sticker placement on team helmets visible during games.",
+    "quantity": 1,
+    "category": "propertyRightsExposure"
+  },
+  {
+    "name": "Signed Memorabilia Package",
+    "cost": 5000,
+    "notes": "Collection of signed team memorabilia items for partner use.",
+    "quantity": 10,
+    "category": "propertyRightsExposure"
+  },
+  {
+    "name": "Team Photo Opportunity",
+    "cost": 8000,
+    "notes": "Exclusive photo opportunity with team players for partner events.",
+    "quantity": 2,
+    "category": "propertyRightsExposure"
+  },
+  {
+    "name": "Radio Commercial Spot",
+    "cost": 500,
+    "notes": "30-second commercial spot during team radio broadcast.",
+    "quantity": 50,
+    "category": "broadcastOtherMedia"
+  },
+  {
+    "name": "Podcast Sponsorship",
+    "cost": 2000,
+    "notes": "Sponsorship of team-produced podcast series with brand mentions.",
+    "quantity": 10,
+    "category": "broadcastOtherMedia"
+  },
+  {
+    "name": "TV Broadcast Integration",
+    "cost": 15000,
+    "notes": "Brand integration during televised game broadcasts.",
+    "quantity": 5,
+    "category": "broadcastOtherMedia"
+  },
+  {
+    "name": "Streaming Service Sponsorship",
+    "cost": 8000,
+    "notes": "Brand presence during team's streaming service broadcasts.",
+    "quantity": 8,
+    "category": "broadcastOtherMedia"
+  },
+  {
+    "name": "Stadium Naming Rights",
+    "cost": 5000000,
+    "notes": "Exclusive naming rights for stadium facility.",
+    "quantity": 1,
+    "category": "other"
+  },
+  {
+    "name": "Merchandise Fund Contribution",
+    "cost": 10000,
+    "notes": "Financial contribution to team merchandise fund.",
+    "quantity": 1,
+    "category": "other"
+  },
+  {
+    "name": "Activation Fund",
+    "cost": 25000,
+    "notes": "Fund allocated for various marketing activations throughout season.",
+    "quantity": 1,
+    "category": "other"
+  },
+  {
+    "name": "Premium Beverage Selection",
+    "cost": 15000,
+    "notes": "Upgraded wine and beverage selection for partner hospitality events.",
+    "quantity": 50,
+    "category": "other"
+  },
+  {
+    "name": "Custom Branded Merchandise",
+    "cost": 5000,
+    "notes": "Custom branded merchandise items for partner distribution.",
+    "quantity": 200,
+    "category": "other"
+  },
+  {
+    "name": "Catering Services",
+    "cost": 12000,
+    "notes": "Premium catering services for partner hospitality events.",
+    "quantity": 10,
+    "category": "other"
+  },
+  {
+    "name": "Event Planning Services",
+    "cost": 18000,
+    "notes": "Full-service event planning for partner activations and hospitality.",
+    "quantity": 3,
+    "category": "other"
+  }
+]

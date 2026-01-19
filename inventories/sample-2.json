@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Digital Display Board",
+    "cost": 500,
+    "notes": "Large electronic display positioned at midfield, visible to broadcast cameras during games.",
+    "quantity": 50,
+    "category": "signage"
+  },
+  {
+    "name": "Executive Lounge Passes",
+    "cost": 15000,
+    "notes": "Access to premium hospitality area for corporate partners and their guests.",
+    "quantity": 2,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Contest Prize Giveaway",
+    "cost": 5000,
+    "notes": "In-stadium contest where one lucky fan wins a grand prize vehicle.",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Online Brand Presence",
+    "cost": 2000,
+    "notes": "Logo and branding featured on official team website homepage.",
+    "quantity": 500,
+    "category": "digitalMedia"
+  },
+  {
+    "name": "Mid-Game Fan Engagement",
+    "cost": 3000,
+    "notes": "Interactive activation during seventh inning break to engage spectators.",
+    "quantity": 20,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Headwear Distribution Event",
+    "cost": 8000,
+    "notes": "Promotional event where branded caps are given to fans in attendance.",
+    "quantity": 75,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Corporate Suite Rental",
+    "cost": 120000,
+    "notes": "One-time use of premium suite facility for partner company event.",
+    "quantity": 1,
+    "category": "venueEvents"
+  },
+  {
+    "name": "Premium Beverage Selection",
+    "cost": 15000,
+    "notes": "Upgraded wine selection for partner hospitality events.",
+    "quantity": 50,
+    "category": "other"
+  }
+]

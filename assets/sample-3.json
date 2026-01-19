@@ -1,0 +1,62 @@
+[
+  {
+    "name": "LED Stadium Signage",
+    "description": "MASSIVE LED SIGN! To Appear on 50-yard line, facing the cameras.",
+    "type": "digitalSignage",
+    "quantity": 100
+  },
+  {
+    "name": "VIP Suite Access",
+    "description": "Premium suite access for partner events and corporate hospitality.",
+    "type": "premiumHospitality",
+    "quantity": 1
+  },
+  {
+    "name": "Golden Ticket Activation",
+    "description": "Golden ticket activation, someone at the game will win a free car!",
+    "type": "inGameActivation",
+    "quantity": 1
+  },
+  {
+    "name": "Website Inclusion",
+    "description": "Brand inclusion on team website homepage with logo placement.",
+    "type": "websiteInclusion",
+    "quantity": 1000
+  },
+  {
+    "name": "Social Media Posts",
+    "description": "Branded social media content posted across team's official accounts.",
+    "type": "socialPosts",
+    "quantity": 10
+  },
+  {
+    "name": "Player Appearance Event",
+    "description": "Current team player to appear at partner promotional event.",
+    "type": "playerAppearances",
+    "quantity": 2
+  },
+  {
+    "name": "Radio Advertisement",
+    "description": "Commercial spot during team radio broadcast.",
+    "type": "radioSpot",
+    "quantity": 25
+  },
+  {
+    "name": "Jersey Patch Sponsorship",
+    "description": "Brand logo patch on team jerseys for the season.",
+    "type": "jerseyPatch",
+    "quantity": 1
+  },
+  {
+    "name": "Tailgate Space",
+    "description": "Designated tailgate area for partner pre-game events.",
+    "type": "tailgateSpace",
+    "quantity": 5
+  },
+  {
+    "name": "Newsletter Inclusion",
+    "description": "Brand logo and messaging in team newsletter.",
+    "type": "newsletterInclusion",
+    "quantity": 1500
+  }
+]
