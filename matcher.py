@@ -91,7 +91,7 @@ class InventoryMatcher:
         self.embedding_model = SentenceTransformer(embedding_model)
         
         # Generate embeddings for inventory items
-        texts = [f"{item.name}. {item.notes}" for item in self.inventory_items]
+        texts = [f"{item.name}: {item.notes}" for item in self.inventory_items]
         self.inventory_embeddings = self.embedding_model.encode(texts, convert_to_numpy=True)
         
         # Build FAISS index
@@ -124,8 +124,9 @@ class InventoryMatcher:
         # Convert asset type to category
         asset_category = asset_type_to_category(asset_type)
         
-        # Embed asset description
-        asset_embedding = self.embedding_model.encode([asset_description], convert_to_numpy=True)[0]
+        # Embed asset (name + description for consistency with inventory)
+        asset_text = f"{asset_name}: {asset_description}"
+        asset_embedding = self.embedding_model.encode([asset_text], convert_to_numpy=True)[0]
         
         # Search FAISS index for similar items
         k = min(top_k * 2, len(self.inventory_items))  # Get more candidates to filter
