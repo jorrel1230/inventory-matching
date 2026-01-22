@@ -105,17 +105,23 @@ class InventoryMatcher:
             "name_similarity": 0.30,
             "description_similarity": 0.40
         }
+        
+        # Minimum score threshold (below this, return None/empty)
+        self.min_score_threshold = 0.5
     
-    def match(self, asset: Dict[str, Any], top_k: int = 10) -> List[MatchResult]:
+    def match(self, asset: Dict[str, Any], top_k: int = 10, min_score: float = None) -> List[MatchResult]:
         """
         Match an asset to inventory items.
         
         Args:
             asset: Asset dict with keys: name, description, type, quantity
             top_k: Number of top matches to return
+            min_score: Minimum score threshold (defaults to self.min_score_threshold)
+                       Matches below this score will be filtered out
             
         Returns:
             List of MatchResult objects sorted by total_score (descending)
+            Returns empty list if no matches meet the threshold
         """
         asset_name = asset.get("name", "")
         asset_description = asset.get("description", "")
@@ -163,6 +169,12 @@ class InventoryMatcher:
                 description_similarity=desc_score
             ))
         
-        # Sort by total score (descending) and return top_k
+        # Sort by total score (descending)
         results.sort(key=lambda x: x.total_score, reverse=True)
-        return results[:top_k]
+        
+        # Apply minimum score threshold
+        threshold = min_score if min_score is not None else self.min_score_threshold
+        filtered_results = [r for r in results if r.total_score >= threshold]
+        
+        # Return top_k matches that meet threshold
+        return filtered_results[:top_k]
